@@ -1,1 +1,1 @@
-trying to learn how to add a photo gulp.
+![Kazin](Kazin%20on%20TikTok.webp)
